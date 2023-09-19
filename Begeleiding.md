@@ -13,10 +13,10 @@ Uiteindelijk moest elk groepje hun definitieve schets gaan presenteren en uitleg
 
 ## Star-reflectie
 
-Starr reflectie:
-S: Ik heb Belkacem geholpen met zijn code. Ik heb hem vooral bekend gemaakt met prettier en comments plaatsen. Samen hebben we dingen in zijn code gelijk aangepast en hij begreep alles. Nu kan hij het zelf toe gaan passen.
-T: De opdracht was om issues in te schieten.
-A: Ik heb issues ingeschoten en heb gelijk geholpen met een aantal te verwerken.
-R: Het gevolg was dat hij nu sommige dingen beter begrijpt en dit meer kan nemen naar een volgend project.
-R: Het was fijn om te zien hoe ik iemand kon helpen die nu meer begrijpt.
+* S: Ik heb Belkacem geholpen met zijn code. Ik heb hem vooral bekend gemaakt met prettier en comments plaatsen. Samen hebben we dingen in zijn code gelijk aangepast en hij begreep alles. Nu kan hij het zelf toe gaan passen.
+* T: De opdracht was om issues in te schieten.
+* A: Ik heb issues ingeschoten en heb gelijk geholpen met een aantal te verwerken.
+* R: Het gevolg was dat hij nu sommige dingen beter begrijpt en dit meer kan nemen naar een volgend project.
+* R: Het was fijn om te zien hoe ik iemand kon helpen die nu meer begrijpt.
+
 
