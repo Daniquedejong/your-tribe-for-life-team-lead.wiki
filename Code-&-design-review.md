@@ -1,4 +1,4 @@
-## Issues & hulp 18-09
+## Issues & hulp 
 
 Vandaag hebben we de eerstejaars weer geholpen met een code en design review. Ik heb Belkacem zijn code bekeken en hierna een aantal [issues](https://github.com/Belkace1/your-tribe-squad-page/issues) ingeschoten. Ik heb alles uitgelegd wat ik bedoelde en daarna hebben we het samen gelijk toegepast. Nu staat zijn code goed en snapt hij het. Ik heb hem ook uitgelegd hoe comments werken, dus hij kan zijn code nu gestructureerd met prettier en comments gaan maken. 
 
@@ -7,6 +7,17 @@ Vandaag hebben we de eerstejaars weer geholpen met een code en design review. Ik
 Verder heb ik Belkacem een youtube [filmpje](https://www.youtube.com/watch?v=HGTJBPNC-Gw) via teams gestuurd. Hij heeft nog niet veel ervaring en vind sommige dingen nog moeilijk. In het 4 uur lange filmpje worden alle basics van HTML en CSS uitgelegd. Dit heeft mij vorig jaar ook geholpen.
 
 <img src='https://github.com/Daniquedejong/your-tribe-for-life-team-lead/assets/112856683/4bda0f75-9b12-4457-9982-a84df33c79a1' width=20%>
+
+## Design issues
+Ik heb bij Robin wat [issues](https://github.com/Robin1224/look-and-feel-living-styleguide-1/issues) ingeschoten over zijn design.
+
+<img src='https://github.com/Daniquedejong/your-tribe-for-life-team-lead/assets/112856683/46a38e25-5e91-44b5-ba5f-0e41b3726626' width=30%>
+
+
+Verder heb ik bij Yassir ook nog wat [issues](https://github.com/TristanKatte/look-and-feel-living-styleguide/issues?q=is%3Aissue+is%3Aclosed) ingeschoten. Hij had de repo van Tristan geforked, dus hier heb ik ze ingeschoten.
+
+
+<img src='https://github.com/Daniquedejong/your-tribe-for-life-team-lead/assets/112856683/a6ad7e9b-962f-461b-b67d-6ecf18602c1d' width=30%>
 
 
 
