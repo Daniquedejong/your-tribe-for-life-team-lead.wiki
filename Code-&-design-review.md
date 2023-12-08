@@ -20,5 +20,18 @@ Verder heb ik bij Yassir ook nog wat [issues](https://github.com/TristanKatte/lo
 <img src='https://github.com/Daniquedejong/your-tribe-for-life-team-lead/assets/112856683/a6ad7e9b-962f-461b-b67d-6ecf18602c1d' width=30%>
 
 
+### Eerste en tweedejaars
+Vandaag hebben we samen gezeten met drie eerstejaars en drie tweedejaars. We hebben bij de eerstejaars gekeken naar hoe ze voor het eerst iets met javascript hebben gedaan.
 
+* Issues op [Misah](https://github.com/MisahSaid/fix-the-flow-interactive-website).
+* Issues op [Lemuel](https://github.com/lemuelmgsn/fix-the-flow-interactive-website/issues).
+* Issues op [Rona](https://github.com/Ronabundy1/fix-the-flow-interactive-website/issues).
 
+Met de tweedejaars hebben we besproken wat we hebben gemaakt voor onze creative coding.
+
+* Issues op [Maaike](https://github.com/Maaike0904/back-to-static-creative-coding/issues).
+* Issues op [Roelie](https://github.com/r20222/back-to-static-creative-coding/issues).
+
+Hun issues op mij.
+
+* Mijn [issues](https://github.com/Daniquedejong/back-to-static-creative-coding/issues).
