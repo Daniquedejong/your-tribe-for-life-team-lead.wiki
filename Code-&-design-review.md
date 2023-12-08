@@ -35,3 +35,5 @@ Met de tweedejaars hebben we besproken wat we hebben gemaakt voor onze creative 
 Hun issues op mij.
 
 * Mijn [issues](https://github.com/Daniquedejong/back-to-static-creative-coding/issues).
+
+Ik heb laten zien wat ik heb gemaakt. Ook heb ik ze laten zien wat ik in de code doe. Ze hebben mij feedback gegeven en issues ingeschoten. Hier ga ik nog aan werken en ze closen.
